@@ -1,1 +1,1 @@
-Welcome to the application-design-practice wiki!
+API Document는 첨부 파일을 확인해주세요!
