@@ -1,1 +1,1 @@
-Database 설계는 첨부 파일을 확인해주세요!
+![image](https://user-images.githubusercontent.com/52318666/185064987-aa01e475-8bdc-4517-af00-fd608ec75e8f.png)
